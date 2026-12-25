@@ -1,0 +1,25 @@
+# 七猫登录态与私密 Cookie（严禁提交）
+.qimao_auth_state.json
+.auth_*.json
+*cookie*.txt
+*cookies*.json
+
+# 本地个人配置与运行进度账本
+config.json
+qimao_publish_progress.md
+.gui_state.json
+
+# 运行日志与报错截图
+*.log
+*.log.*
+errors/
+logs/
+error_*.png
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/

@@ -1,0 +1,17 @@
+{
+  "book_id": "YOUR_BOOK_ID",
+  "chapters_dir": "./chapters",
+  "delay_between_chapters": 4,
+  "delay_jitter": 2,
+  "headless": false,
+  "max_retries": 2,
+  "default_mode": "draft",
+  "default_per_day": 4,
+  "default_time": "08:00,12:00,18:00,21:00",
+  "browser_timeout": 20000,
+  "auto_unique": true,
+  "auto_volume": true,
+  "auto_continue": true,
+  "skip_existing": true,
+  "use_ai": false
+}
